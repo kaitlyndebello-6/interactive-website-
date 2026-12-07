@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="An interactive café guide inspired by Candlewood Market in Fairfield, Connecticut.">
+    <title>Candlewood Market | Fairfield Café Guide</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="picker.js" defer></script>
+</head>
+<body>
+    <p class="disclaimer">This website was created for educational purposes only and does not represent or reflect the official website of the business.</p>
+    <header class="masthead wrap">
+        <a class="brand" href="#top">Candlewood Market</a>
+        <nav aria-label="Main navigation">
+            <a href="#picker">Café picker</a>
+            <a href="#visit">Visit</a>
+        </nav>
+    </header>
+    <main id="top" class="wrap">
+        <section class="hero" aria-labelledby="title">
+            <div class="hero-copy">
+                <p class="location">Fairfield, Connecticut</p>
+                <h1 id="title">Your next café stop</h1>
+                <p>Find something to sip or share at Candlewood Market, a family-owned café and market on Fairfield’s Sportsplex campus.</p>
+                <a class="button primary" href="#picker">Find your café pick <span aria-hidden="true">↓</span></a>
+            </div>
+            <figure>
+                <img src="cafe.jpg" alt="Café counter and seating in warm light" width="1200" height="793" fetchpriority="high">
+                <figcaption>Illustrative café photo</figcaption>
+            </figure>
+        </section>
+
+        <section id="picker" class="picker" aria-labelledby="picker-title">
+            <div>
+                <h2 id="picker-title">What sounds good?</h2>
+                <p>Choose a craving for a suggestion from the café menu.</p>
+                <fieldset id="choices" hidden>
+                    <legend>Pick a category</legend>
+                    <div class="options">
+                        <label><input type="radio" name="craving" value="coffee" checked> Coffee</label>
+                        <label><input type="radio" name="craving" value="smoothie"> Smoothie</label>
+                        <label><input type="radio" name="craving" value="food"> A bite to eat</label>
+                    </div>
+                </fieldset>
+            </div>
+            <div class="result">
+                <div role="status" aria-atomic="true">
+                    <h3 id="suggestion">Nitro cold brew</h3>
+                    <p id="description">Start with a smooth, cold coffee with a creamy finish.</p>
+                </div>
+                <a href="https://www.candlewoodmarket.com/menu">Explore the official menu <span aria-hidden="true">↗</span></a>
+            </div>
+        </section>
+
+        <section id="visit" class="visit" aria-labelledby="visit-title">
+            <div>
+                <h2 id="visit-title">Visit the market</h2>
+                <p>Stop for coffee, grab lunch, or browse Connecticut-made products.</p>
+                <address>85 Mill Plain Road<br>Fairfield, CT 06824</address>
+            </div>
+            <div class="visit-links">
+                <a class="button primary" href="https://www.google.com/maps/dir/?api=1&amp;destination=Candlewood%20Market%2C%2085%20Mill%20Plain%20Road%2C%20Fairfield%2C%20CT">Get directions <span aria-hidden="true">↗</span></a>
+                <a class="button" href="https://share.google/fASnlUyNeiOzz76xR">Google Business Profile <span aria-hidden="true">↗</span></a>
+                <a class="button" href="https://www.instagram.com/candlewoodmarket/?hl=en">Instagram <span aria-hidden="true">↗</span></a>
+            </div>
+        </section>
+    </main>
+    <footer class="wrap">
+        <p>MKTG 2241 · Fairfield University</p>
+        <a href="https://www.candlewoodmarket.com/">Candlewood Market’s official website <span aria-hidden="true">↗</span></a>
+    </footer>
+</body>
+</html>
