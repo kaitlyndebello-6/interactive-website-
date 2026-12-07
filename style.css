@@ -1,18 +1,18 @@
 :root {
     color-scheme: light;
-    --paper: #f7f3e9;
-    --ink: #182c24;
-    --green: #204d3b;
-    --line: #c4cdc1;
-    --soft: #e5ebe1;
-    --gold: #f7d99e;
+    --paper: #f3f8ed;
+    --ink: #17281a;
+    --green: #173e26;
+    --line: #c7d8bb;
+    --soft: #e6f1db;
+    --lime: #b9f54a;
 }
 
 * { box-sizing: border-box; }
 body { margin: 0; color: var(--ink); background: var(--paper); font: 1rem/1.6 system-ui, sans-serif; }
 a { color: inherit; text-underline-offset: .25em; }
 a:hover { text-decoration-thickness: 2px; }
-:focus-visible { outline: 3px solid #99521a; outline-offset: 4px; }
+:focus-visible { outline: 3px solid #356419; outline-offset: 4px; }
 .wrap { width: min(1150px, calc(100% - 48px)); margin-inline: auto; }
 .disclaimer { margin: 0; padding: .65rem 1rem; text-align: center; background: var(--green); color: white; font-size: .85rem; }
 .masthead, footer { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: .75rem 1.5rem; padding-block: 1.1rem; }
@@ -32,14 +32,14 @@ img { display: block; width: 100%; height: auto; aspect-ratio: 4/3; object-fit: 
 figcaption { font-size: .75rem; margin-top: .35rem; text-align: right; }
 .button { display: inline-flex; align-items: center; gap: .5rem; padding: .65rem 1rem; border: 1px solid var(--green); border-radius: 6px; font-weight: 650; text-decoration: none; }
 .button:hover { background: var(--soft); }
-.primary { background: var(--green); color: white; }
-.primary:hover { background: var(--ink); }
+.primary { background: var(--lime); color: var(--ink); }
+.primary:hover { background: #a3e639; }
 .picker { display: grid; grid-template-columns: 1fr 1fr; align-items: start; gap: 1.5rem; padding: clamp(1.25rem, 4vw, 3rem); border-radius: 12px; background: var(--soft); }
 fieldset { border: 0; padding: 0; margin: 0; min-width: 0; }
 legend { padding: 0; margin-bottom: .5rem; font-weight: 650; }
 .options { gap: .5rem; }
 .options label { display: inline-flex; align-items: center; gap: .4rem; padding: .45rem .65rem; border: 1px solid #7c9283; background: var(--paper); border-radius: 6px; cursor: pointer; }
-.options label:has(:checked) { border-color: var(--green); background: var(--gold); }
+.options label:has(:checked) { border-color: var(--green); background: var(--lime); }
 .options input { margin: 0; accent-color: var(--green); }
 .result { padding: clamp(1rem, 3vw, 2rem); border: 1px solid var(--line); border-radius: 8px; background: var(--paper); }
 .result a { font-weight: 650; }
@@ -53,37 +53,25 @@ footer p { margin: 0; }
     h1 { max-width: none; }
 }
 
-/* Café palette and spacious layout */
-:root {
-    --paper: #f6efe3;
-    --ink: #2e241c;
-    --green: #563728;
-    --line: #d7c5ae;
-    --soft: #eee2d1;
-    --gold: #efcd94;
-}
-
-.disclaimer { background: #35271f; }
-.brand { color: #563728; }
 .hero {
     gap: 0;
     padding: 0;
     margin-block: clamp(1.5rem, 4vw, 3rem);
-    background: #fffaf1;
+    background: #fafff5;
     border: 1px solid var(--line);
     border-radius: 18px;
     overflow: hidden;
 }
 .hero-copy { padding: clamp(1.5rem, 5vw, 4.5rem); }
 .hero h1 { max-width: none; font-size: clamp(2.75rem, 6vw, 5.7rem); line-height: .97; }
-.hero figure { display: grid; grid-template-rows: 1fr auto; align-self: stretch; min-width: 0; background: #efe3d1; }
+.hero figure { display: grid; grid-template-rows: 1fr auto; align-self: stretch; min-width: 0; background: #dfecd3; }
 .hero img { height: 100%; min-height: 0; border-radius: 0; object-position: center; }
 figcaption { margin: 0; padding: .35rem .85rem; }
 .button, .options label { transition: background-color .2s ease, border-color .2s ease; }
 .button { border-radius: 999px; }
-.picker { background: #e9dec9; border: 1px solid var(--line); border-radius: 18px; }
-.options label { border-color: #a48c71; border-radius: 999px; }
-.result { background: #fffbf4; }
+.picker { background: #e6f1db; border: 1px solid var(--line); border-radius: 18px; }
+.options label { border-color: #789166; border-radius: 999px; }
+.result { background: #fafff5; }
 .visit {
     display: grid;
     grid-template-columns: 1fr 1fr;
@@ -91,7 +79,7 @@ figcaption { margin: 0; padding: .35rem .85rem; }
     gap: 1.5rem 2rem;
     margin-block: clamp(1.5rem, 4vw, 3rem);
     padding: clamp(1.25rem, 4vw, 3rem);
-    background: #fffaf1;
+    background: #fafff5;
     border: 1px solid var(--line);
     border-radius: 18px;
 }
