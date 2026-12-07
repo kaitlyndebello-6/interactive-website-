@@ -1,7 +1,7 @@
 const recommendations = {
     coffee: {
-        title: "Nitro cold brew",
-        description: "Start with a smooth, cold coffee with a creamy finish."
+        title: "Cold brew",
+        description: "Try a smooth, chilled coffee served over ice."
     },
     smoothie: {
         title: "Fruit smoothie",
